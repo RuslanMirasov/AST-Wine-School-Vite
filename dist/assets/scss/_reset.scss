@@ -30,7 +30,15 @@ html {
   font-family: var(--font);
   --lh: 1.3;
   font-weight: 400;
-  scroll-padding-top: 45px;
+  scroll-padding-top: var(--header-height, 45px);
+
+  @media (min-width: 1920px) {
+    --header-height: 72px;
+
+    &:has(> .body.a11y) {
+      scroll-padding-top: calc(var(--header-height) + 40px);
+    }
+  }
 }
 
 html,
@@ -139,7 +147,7 @@ textarea {
   transform: translate(0%, 20px);
   opacity: 0;
   animation: mainFadeIn 0.8s var(--cubic) forwards paused;
-  padding-top: 45px;
+  padding-top: var(--header-height, 45px);
 }
 
 .loaded {
@@ -518,7 +526,7 @@ textarea {
 
 .a11y {
   .main {
-    padding-top: 85px;
+    padding-top: calc(var(--header-height, 45px) + 40px);
   }
   &.a11y-font-large {
     .magenta-link {

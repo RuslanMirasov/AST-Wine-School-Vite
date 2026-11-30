@@ -696,8 +696,13 @@ ul li.search-toggle-el {
     }
   }
 
-  .header-dropdown .search-form .input {
-    font-size: var(--fs-16);
+  .header-dropdown .search-form {
+    max-width: 320px;
+    margin-inline: 0;
+
+    .input {
+      font-size: var(--fs-16);
+    }
   }
 
   .mega-menu .socials a {

@@ -421,7 +421,15 @@ html {
   font-family: var(--font);
   --lh: 1.3;
   font-weight: 400;
-  scroll-padding-top: 45px;
+  scroll-padding-top: var(--header-height, 45px);
+}
+@media (min-width: 1920px) {
+  html {
+    --header-height: 72px;
+  }
+  html:has(> .body.a11y) {
+    scroll-padding-top: calc(var(--header-height) + 40px);
+  }
 }
 
 html,
@@ -529,7 +537,7 @@ textarea {
   transform: translate(0%, 20px);
   opacity: 0;
   animation: mainFadeIn 0.8s var(--cubic) forwards paused;
-  padding-top: 45px;
+  padding-top: var(--header-height, 45px);
 }
 
 .loaded .main {
@@ -895,7 +903,7 @@ textarea {
 }
 
 .a11y .main {
-  padding-top: 85px;
+  padding-top: calc(var(--header-height, 45px) + 40px);
 }
 .a11y.a11y-font-large .magenta-link.fs--16 {
   font-size: 32px;
@@ -908,7 +916,7 @@ textarea {
   left: 0px;
   z-index: 20;
   width: 100%;
-  height: 46px;
+  height: var(--header-height, 46px);
   box-sizing: content-box;
   border-bottom: 1px solid rgba(0, 0, 0, 0);
   transform: translateY(-200%);
@@ -965,6 +973,11 @@ textarea {
 .logo svg {
   width: 123px;
   height: auto;
+}
+@media (min-width: 1920px) {
+  .logo svg {
+    width: 134px;
+  }
 }
 @media (max-width: 1023px) {
   .logo svg {
@@ -1668,6 +1681,10 @@ textarea {
   .recomendations-menu .title,
   .recomendations-menu .recomendation p {
     font-size: var(--fs-16);
+  }
+  .header-dropdown .search-form {
+    max-width: 320px;
+    margin-inline: 0;
   }
   .header-dropdown .search-form .input {
     font-size: var(--fs-16);
