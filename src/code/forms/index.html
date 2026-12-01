@@ -152,7 +152,7 @@
         color: #ef9f76;
       }
       /* Подзаголовки и таблицы документации */
-      .profile-content h3 code,
+      .profile-content h4 code,
       .profile-content td code {
         padding: 1px 6px;
         border-radius: 6px;
@@ -315,7 +315,7 @@
                 </li>
               </ul>
 
-              <h2 class="title title--32 upper full">Когда проверяются поля</h2>
+              <h3 class="title title--32 upper full">Когда проверяются поля</h3>
 
               <ul class="list">
                 <li>
@@ -332,7 +332,7 @@
                 </li>
               </ul>
 
-              <h2 class="title title--32 upper full">Правила проверки</h2>
+              <h3 class="title title--32 upper full">Правила проверки</h3>
 
               <p class="text">Правило выбирается в таком порядке, первое найденное применяется:</p>
 
@@ -390,9 +390,9 @@
 
               <p class="text">Стандартные атрибуты <code>required</code>, <code>minlength</code>, <code>maxlength</code>, <code>min</code>, <code>max</code>, <code>step</code> работают без JS-настроек: их проверяет браузерный API, модуль только выводит текст.</p>
 
-              <h2 class="title title--32 upper full">Тексты ошибок</h2>
+              <h3 class="title title--32 upper full">Тексты ошибок</h3>
 
-              <h3 class="title title--24 full">Свой текст для конкретной проверки</h3>
+              <h4 class="title title--24 full">Свой текст для конкретной проверки</h4>
 
               <div class="docs-table-wrapper">
                 <table class="docs-table">
@@ -428,7 +428,7 @@
 
               <p class="text">Проверки идут по порядку: <code>required</code>, <code>minlength</code>, <code>maxlength</code>, <code>min</code>, <code>max</code>, <code>step</code>, <code>pattern</code>, правило. Показывается первая сработавшая.</p>
 
-              <h3 class="title title--24 full">Общий текст <code>data-error-text</code></h3>
+              <h4 class="title title--24 full">Общий текст <code>data-error-text</code></h4>
 
               <p class="text">Применяется, когда для сработавшей проверки нет точечного атрибута.</p>
 
@@ -450,7 +450,7 @@
                 </div>
               </div>
 
-              <h2 class="title title--32 upper full">Где выводятся ошибки</h2>
+              <h3 class="title title--32 upper full">Где выводятся ошибки</h3>
 
               <p class="text">По умолчанию ошибка появляется под каждым полем. Чтобы собрать все ошибки формы в один блок, добавьте его внутрь формы. Режим переключается сам по наличию блока.</p>
 
@@ -465,7 +465,7 @@
 
               <p class="text">В общем блоке ошибка выглядит как «Название поля: текст». Если текст задан через <code>data-error-text</code> или точечный атрибут, он выводится целиком, без названия поля.</p>
 
-              <h2 class="title title--32 upper full">Ошибка от сервера</h2>
+              <h3 class="title title--32 upper full">Ошибка от сервера</h3>
 
               <p class="text">Если ошибка известна на сервере (например, после невалидной отправки компонент перерисовал форму), её можно вывести прямо в разметке. JS найдёт её, не создаст дубль и сам уберёт, когда пользователь введёт верное значение.</p>
 
@@ -496,9 +496,9 @@
                 </li>
               </ul>
 
-              <h2 class="title title--32 upper full">Поля особых типов</h2>
+              <h3 class="title title--32 upper full">Поля особых типов</h3>
 
-              <h3 class="title title--24 full">Файл</h3>
+              <h4 class="title title--24 full">Файл</h4>
 
               <div class="code-block-wrapper">
                 <div class="code-block">
@@ -529,7 +529,7 @@
 
               <p class="text">Неподходящий файл сразу сбрасывается. Это проверка для удобства пользователя: размер и тип файла обязательно проверять ещё раз на сервере.</p>
 
-              <h3 class="title title--24 full">Радио-кнопки</h3>
+              <h4 class="title title--24 full">Радио-кнопки</h4>
 
               <p class="text">Группу всегда оборачивать в <code>&lt;fieldset&gt;</code> с <code>&lt;legend&gt;</code>: ошибка выводится одна на всю группу, а <code>&lt;legend&gt;</code> служит её заголовком.</p>
 
@@ -546,7 +546,7 @@
                 </div>
               </div>
 
-              <h3 class="title title--24 full">Выпадающий список</h3>
+              <h4 class="title title--24 full">Выпадающий список</h4>
 
               <p class="text"><code>&lt;select data-select&gt;</code> превращается в стилизованный список (Choices.js). Валидация работает без настроек, класс ошибки сам дублируется на обёртку <code>.choices</code>.</p>
 
@@ -566,7 +566,7 @@
                 </div>
               </div>
 
-              <h3 class="title title--24 full">Код подтверждения</h3>
+              <h4 class="title title--24 full">Код подтверждения</h4>
 
               <p class="text">Скрытое поле <code>data-code="4"</code> само создаёт рядом 4 ячейки для ввода. На сервер уходит только скрытое поле с полным кодом, у ячеек нет <code>name</code>.</p>
 
@@ -581,7 +581,7 @@
                 </div>
               </div>
 
-              <h3 class="title title--24 full">Маски полей</h3>
+              <h4 class="title title--24 full">Маски полей</h4>
 
               <div class="docs-table-wrapper">
                 <table class="docs-table">
@@ -596,13 +596,13 @@
                 </table>
               </div>
 
-              <h2 class="title title--32 upper full">Настройки</h2>
+              <h3 class="title title--32 upper full">Настройки</h3>
 
-              <h3 class="title title--24 full">Отключить вывод текстов ошибок</h3>
+              <h4 class="title title--24 full">Отключить вывод текстов ошибок</h4>
 
               <p class="text">Флаг <code>SHOW_ERRORS</code> в <code>assets/js/forms/errorRenderer.js</code> действует на все формы сайта. При <code>false</code> поля по-прежнему подсвечиваются красным, но тексты ошибок не выводятся.</p>
 
-              <h3 class="title title--24 full">Добавить своё правило</h3>
+              <h4 class="title title--24 full">Добавить своё правило</h4>
 
               <p class="text">Например, проверка ОГРН. Правило добавляется в <code>customRules</code> в <code>assets/js/forms/validationRules.js</code>:</p>
 

@@ -278,7 +278,7 @@
 
               <p class="text">Вся логика подключается одним файлом <code>assets/js/scripts.js</code>, он сам импортирует остальные модули. Как подключить его в шаблон, описано в <a href="%ROOT%code/" class="magenta under">Быстром старте</a>. Каждый модуль проверяет, есть ли на странице его элементы, и если нет, ничего не делает. Поэтому все модули можно оставлять подключёнными на всех страницах.</p>
 
-              <h2 class="title title--32 upper full">Библиотеки</h2>
+              <h3 class="title title--32 upper full">Библиотеки</h3>
 
               <div class="docs-table-wrapper">
                 <table class="docs-table">
@@ -306,7 +306,7 @@
                 </div>
               </div>
 
-              <h2 class="title title--32 upper full">Модули</h2>
+              <h3 class="title title--32 upper full">Модули</h3>
 
               <div class="docs-table-wrapper">
                 <table class="docs-table">
@@ -341,7 +341,7 @@
                 </table>
               </div>
 
-              <h2 class="title title--32 upper full">Галерея картинок</h2>
+              <h3 class="title title--32 upper full">Галерея картинок</h3>
 
               <p class="text">Клик по картинке открывает её на весь экран. Можно листать стрелками, свайпом и клавиатурой, увеличивать двумя пальцами. Блок с <code>data-gallery</code> объединяет картинки в одну галерею. Картинке нужен <code>data-source</code> с адресом большой версии. Картинки без <code>data-source</code> в галерею не попадают.</p>
 
@@ -369,7 +369,7 @@
                 </li>
               </ul>
 
-              <h2 class="title title--32 upper full">Календарь</h2>
+              <h3 class="title title--32 upper full">Календарь</h3>
 
               <p class="text">Обычное поле <code>type="date"</code> само превращается в календарь, атрибуты добавлять не нужно. <code>required</code> работает как обычно.</p>
 
@@ -389,9 +389,9 @@
                 <p class="text">Посетитель видит дату как <code>21.05.1990</code>, а на сервер под тем же <code>name</code> уходит <code>1990-05-21</code>. Модуль переносит <code>name</code> на скрытое поле, а у видимого поля <code>name</code> убирает. Значение по умолчанию задаётся в <code>value</code> в формате <code>ГГГГ-ММ-ДД</code>.</p>
               </div>
 
-              <h2 class="title title--32 upper full">«Читать полностью»</h2>
+              <h3 class="title title--32 upper full">«Читать полностью»</h3>
 
-              <h3 class="title title--24 full">Один блок текста</h3>
+              <h4 class="title title--24 full">Один блок текста</h4>
 
               <p class="text"><code>data-read-more="N"</code> обрезает текст до N строк. Кнопка «Читать полностью» появляется, только если текст действительно не помещается.</p>
 
@@ -404,7 +404,7 @@
                 </div>
               </div>
 
-              <h3 class="title title--24 full">Несколько абзацев</h3>
+              <h4 class="title title--24 full">Несколько абзацев</h4>
 
               <p class="text"><code>data-read-more-group="N"</code> на обёртке: лимит в N строк считается на все абзацы <code>&lt;p&gt;</code> внутри вместе. Абзацы ниже лимита скрываются до раскрытия.</p>
 
@@ -421,7 +421,7 @@
 
               <p class="text">Абзацы должны быть прямыми потомками обёртки.</p>
 
-              <h2 class="title title--32 upper full">Копирование в буфер</h2>
+              <h3 class="title title--32 upper full">Копирование в буфер</h3>
 
               <p class="text">Кнопка <code>data-copy-to-buffer</code> копирует текст ближайшего блока <code>data-copy</code> и показывает уведомление «Скопировано в буфер обмена».</p>
 
@@ -439,7 +439,7 @@
                 </div>
               </div>
 
-              <h2 class="title title--32 upper full">Звёзды рейтинга</h2>
+              <h3 class="title title--32 upper full">Звёзды рейтинга</h3>
 
               <p class="text"><code>data-rating</code> с оценкой от 0 до 5, можно дробной. Звёзды дорисовываются сами, в том числе в разметке, добавленной AJAX-ом. Текст внутри блока скрыт визуально и нужен для экранных дикторов.</p>
 
@@ -452,7 +452,7 @@
                 </div>
               </div>
 
-              <h2 class="title title--32 upper full">Заказ сертификата</h2>
+              <h3 class="title title--32 upper full">Заказ сертификата</h3>
 
               <p class="text">Данные формы заказа сертификата сохраняются в <code>localStorage</code> под ключом <code>certificate-order</code>, чтобы посетитель не потерял их при перезагрузке. После успешной оплаты их нужно очистить, например на странице «Спасибо за заказ»:</p>
 
@@ -467,7 +467,7 @@
 
               <p class="text">Шаги заказа переключает функция <code>toCertStep(popupId, group)</code>: она проверяет поля группы <code>data-cert-group</code> и открывает попап следующего шага.</p>
 
-              <h2 class="title title--32 upper full">Как добавить свой модуль</h2>
+              <h3 class="title title--32 upper full">Как добавить свой модуль</h3>
 
               <ol class="list">
                 <li>

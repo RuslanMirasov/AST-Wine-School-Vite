@@ -543,7 +543,8 @@
     font-size: var(--fs-24);
   }
 
-  > h4 {
+  > h4,
+  > .post-heading--compact {
     clear: both;
     font-size: var(--fs-16);
     font-weight: 700;
@@ -556,6 +557,7 @@
   > h3 + *,
   > h4 + *,
   > p + h4,
+  > p + .post-heading--compact,
   > p:not(:has(> img, > button)) + p:not(:has(> img, > button, > cite, > small)),
   > p + ol,
   > p + ul {
@@ -566,7 +568,8 @@
     margin-top: var(--fs-16);
   }
 
-  > h2 + h4 {
+  > h2 + h4,
+  > h2 + .post-heading--compact {
     margin-top: var(--fs-24);
   }
 
